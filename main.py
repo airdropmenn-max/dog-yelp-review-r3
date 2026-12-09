@@ -1,19 +1,18 @@
 """A Dog's One-Line Yelp Review — make.fun entry (R3).
 
-Writes one short Yelp review, written by a dog about the fire
-hydrant, to /output/entry.txt. Standard library only, no network,
+Writes one short Yelp review, written by a dog about the treat
+jar, to /output/entry.txt. Standard library only, no network,
 no input files: the review is a fixed string, so every run produces
-byte-identical output. The punchline is a double meaning: the dog
-"leaves a review" on the hydrant the way dogs leave reviews.
+byte-identical output. The punchline is the one star itself: the
+treat jar only opens for hands, and the reviewer has paws.
 """
 
 import os
 from pathlib import Path
 
 REVIEW = (
-    "The fire hydrant smells like a hundred dogs, never moves, "
-    "and always has room for one more. Five stars \u2014 I left "
-    "my review right on it."
+    "The treat jar smells like chicken, rattles like chicken, "
+    "and only opens for hands. One star \u2014 I have paws."
 )
 
 
