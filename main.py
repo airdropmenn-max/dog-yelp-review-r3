@@ -11,7 +11,7 @@ import os
 from pathlib import Path
 
 REVIEW = (
-    "The treat jar smells like chicken, rattles like chicken, "
+    "The treat jar smells like chicken, rattles like treats, "
     "and only opens for hands. One star \u2014 I have paws."
 )
 

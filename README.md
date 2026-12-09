@@ -14,7 +14,7 @@ python3 main.py
 
 ## The entry
 
-> The treat jar smells like chicken, rattles like chicken, and only opens for hands. One star — I have paws.
+> The treat jar smells like chicken, rattles like treats, and only opens for hands. One star — I have paws.
 
 `main.py` (standard library only) writes that single line, with no trailing newline, to `/output/entry.txt`.
 
